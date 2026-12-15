@@ -1,0 +1,104 @@
+{
+  "description": "Healthy baseline domain fixture using realistic dig and whois outputs (example.com).",
+  "domain": "example.com",
+  "dns": {
+    "selectedTool": "dig",
+    "executions": [
+      {
+        "queryName": "example.com",
+        "recordType": "A",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 22,
+        "stdout": "example.com.\t\t3600\tIN\tA\t93.184.215.14\n"
+      },
+      {
+        "queryName": "example.com",
+        "recordType": "AAAA",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 19,
+        "stdout": "example.com.\t\t3600\tIN\tAAAA\t2606:2800:21f:cb07:6820:80da:af6b:8b2c\n"
+      },
+      {
+        "queryName": "example.com",
+        "recordType": "NS",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 25,
+        "stdout": "example.com.\t\t86400\tIN\tNS\ta.iana-servers.net.\nexample.com.\t\t86400\tIN\tNS\tb.iana-servers.net.\n"
+      },
+      {
+        "queryName": "example.com",
+        "recordType": "MX",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 18,
+        "stdout": "example.com.\t\t3600\tIN\tMX\t0 .\n"
+      },
+      {
+        "queryName": "example.com",
+        "recordType": "TXT",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 20,
+        "stdout": "example.com.\t\t3600\tIN\tTXT\t\"v=spf1 -all\"\n"
+      },
+      {
+        "queryName": "example.com",
+        "recordType": "CNAME",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 15,
+        "stdout": ""
+      },
+      {
+        "queryName": "_dmarc.example.com",
+        "recordType": "TXT",
+        "role": "dmarc",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 21,
+        "stdout": "_dmarc.example.com.\t3600\tIN\tTXT\t\"v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s\"\n"
+      },
+      {
+        "queryName": "www.example.com",
+        "recordType": "CNAME",
+        "role": "www_cname",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 17,
+        "stdout": "www.example.com.\t3600\tIN\tCNAME\texample.com.\n"
+      }
+    ]
+  },
+  "whois": {
+    "exitCode": 0,
+    "timedOut": false,
+    "missingTool": false,
+    "durationMs": 140,
+    "stdout": "   Domain Name: EXAMPLE.COM\n   Registrar: RESERVED-Internet Assigned Numbers Authority\n   Updated Date: 2024-08-14T07:01:34Z\n   Creation Date: 1995-08-14T04:00:00Z\n   Registry Expiry Date: 2028-08-13T04:00:00Z\n   Domain Status: clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited\n   Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited\n   Domain Status: clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited\n   Name Server: A.IANA-SERVERS.NET\n   Name Server: B.IANA-SERVERS.NET\n   Registrant Organization: Internet Assigned Numbers Authority\n   Registrant Country: US\n"
+  }
+}

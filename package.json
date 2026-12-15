@@ -1,0 +1,20 @@
+{
+  "name": "dns-whois-recon",
+  "version": "1.0.0",
+  "description": "Beginner-friendly DNS and WHOIS information gathering tool with authorization guardrails, OS utility integration, and discrepancy analysis.",
+  "type": "module",
+  "main": "src/cli.mjs",
+  "bin": {
+    "dns-whois-recon": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "demo": "node src/cli.mjs --fixture discrepancy-acme",
+    "demo:healthy": "node src/cli.mjs --fixture healthy-example",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}

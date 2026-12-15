@@ -1,0 +1,10 @@
+Domain Name: EXAMPLE.COM
+Registrar: RESERVED-Internet Assigned Numbers Authority
+Creation Date: 1995-08-14T04:00:00Z
+Updated Date: 2024-08-14T07:01:34Z
+Registry Expiry Date: 2028-08-13T04:00:00Z
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: A.IANA-SERVERS.NET
+Name Server: B.IANA-SERVERS.NET
+Registrant Organization: REDACTED FOR PRIVACY
+Registrant Country: US

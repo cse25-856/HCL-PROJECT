@@ -1,0 +1,7 @@
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    example.com
+Addresses:  2606:2800:220:1:248:1893:25c8:1946
+          93.184.216.34

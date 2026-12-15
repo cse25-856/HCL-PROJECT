@@ -1,0 +1,104 @@
+{
+  "description": "Demo fixture intentionally containing NS mismatch, missing AAAA/DMARC, duplicate SPF, TTL anomalies, and redacted WHOIS fields.",
+  "domain": "acme-demo.test",
+  "dns": {
+    "selectedTool": "dig",
+    "executions": [
+      {
+        "queryName": "acme-demo.test",
+        "recordType": "A",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 24,
+        "stdout": "acme-demo.test.\t\t30\tIN\tA\t203.0.113.10\nacme-demo.test.\t\t30\tIN\tA\t203.0.113.11\n"
+      },
+      {
+        "queryName": "acme-demo.test",
+        "recordType": "AAAA",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 19,
+        "stdout": ""
+      },
+      {
+        "queryName": "acme-demo.test",
+        "recordType": "NS",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 21,
+        "stdout": "acme-demo.test.\t\t300\tIN\tNS\tns1.cloud-edge.test.\nacme-demo.test.\t\t86400\tIN\tNS\tns2.cloud-edge.test.\n"
+      },
+      {
+        "queryName": "acme-demo.test",
+        "recordType": "MX",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 20,
+        "stdout": "acme-demo.test.\t\t3600\tIN\tMX\t10 mail1.acme-demo.test.\nacme-demo.test.\t\t3600\tIN\tMX\t20 mail2.acme-demo.test.\n"
+      },
+      {
+        "queryName": "acme-demo.test",
+        "recordType": "TXT",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 22,
+        "stdout": "acme-demo.test.\t\t300\tIN\tTXT\t\"v=spf1 include:_spf.mailhost.test ~all\"\nacme-demo.test.\t\t300\tIN\tTXT\t\"v=spf1 ip4:203.0.113.0/24 -all\"\nacme-demo.test.\t\t300\tIN\tTXT\t\"site-verification=demo-token-123\"\n"
+      },
+      {
+        "queryName": "acme-demo.test",
+        "recordType": "CNAME",
+        "role": "core",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 16,
+        "stdout": ""
+      },
+      {
+        "queryName": "_dmarc.acme-demo.test",
+        "recordType": "TXT",
+        "role": "dmarc",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 19,
+        "stdout": ""
+      },
+      {
+        "queryName": "www.acme-demo.test",
+        "recordType": "CNAME",
+        "role": "www_cname",
+        "tool": "dig",
+        "exitCode": 0,
+        "timedOut": false,
+        "missingTool": false,
+        "durationMs": 18,
+        "stdout": "www.acme-demo.test.\t300\tIN\tCNAME\tacme-demo.test.\n"
+      }
+    ]
+  },
+  "whois": {
+    "exitCode": 0,
+    "timedOut": false,
+    "missingTool": false,
+    "durationMs": 185,
+    "stdout": "Domain Name: ACME-DEMO.TEST\nRegistrar: Example Registrar LLC\nUpdated Date: 2025-11-01T10:15:00Z\nCreation Date: 2020-03-10T08:00:00Z\nRegistry Expiry Date: 2027-03-10T08:00:00Z\nDomain Status: ok https://icann.org/epp#ok\nName Server: NS1.LEGACY-REGISTRAR.TEST\nName Server: NS2.CLOUD-EDGE.TEST\nRegistrant Name: REDACTED FOR PRIVACY\nRegistrant Organization: Privacy Protect, LLC\nRegistrant Country: US\nRegistrant Email: Please query the RDDS service of the Registrar of Record\n"
+  }
+}

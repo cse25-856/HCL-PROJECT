@@ -1,0 +1,12 @@
+# Generated scan reports (keep .gitkeep tracked)
+outputs/*.json
+outputs/*.md
+!outputs/.gitkeep
+
+# Local user config with personal authorized domains
+config/authorized-targets.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+node_modules/

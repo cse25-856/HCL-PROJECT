@@ -1,0 +1,6 @@
+example.com has address 93.184.216.34
+example.com has IPv6 address 2606:2800:220:1:248:1893:25c8:1946
+example.com name server a.iana-servers.net.
+example.com mail is handled by 10 mail.example.com.
+example.com descriptive text "v=spf1 -all"
+www.example.com is an alias for example.com.

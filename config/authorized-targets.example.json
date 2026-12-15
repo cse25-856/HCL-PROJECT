@@ -1,0 +1,16 @@
+{
+  "_comment": "Copy or edit this file to list domains you explicitly own or have written authorization to inspect.",
+  "authorized_domains": [
+    "example.com",
+    "example.org",
+    "acme-demo.test"
+  ],
+  "defaults": {
+    "timeout_ms": 8000,
+    "dns_tool": "auto",
+    "output_dir": "outputs",
+    "check_www_cname": true,
+    "low_ttl_threshold": 60,
+    "high_ttl_threshold": 86400
+  }
+}
